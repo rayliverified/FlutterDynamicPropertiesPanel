@@ -20,11 +20,11 @@ dependencies:
   flutter:
     sdk: flutter
   color_picker_plus: ^1.0.0
-  dotted_border: ^3.0.0
-  flutter_lucide: ^1.9.0
+  dotted_border: ^3.1.0
+  flutter_lucide: ^1.41.0
   json_view_plus: ^1.0.0
-  shared_preferences: ^2.5.3
-  textf: ^1.2.2
+  shared_preferences: ^2.5.5
+  textf: ^1.2.4
 
 dev_dependencies:
   flutter_test:

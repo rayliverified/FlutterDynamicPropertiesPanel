@@ -6,6 +6,8 @@ analyzer:
     unreachable_switch_default: ignore
     unused_element: ignore
     unused_field: ignore
+  exclude:
+    - build/**
 
 linter:
   rules:

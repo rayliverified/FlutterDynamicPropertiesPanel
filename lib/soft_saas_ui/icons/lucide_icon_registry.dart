@@ -91,7 +91,9 @@ const Map<String, IconData> lucideIconRegistry = <String, IconData>{
   'unlink': LucideIcons.unlink,
   'move': LucideIcons.move,
   'mouse_pointer': LucideIcons.mouse_pointer,
-  'history': LucideIcons.history,
+  'rotate_ccw_clock': LucideIcons.rotate_ccw_clock,
+  // Compatibility alias for Lucide's former `history` export.
+  'history': LucideIcons.rotate_ccw_clock,
   'rotate_cw': LucideIcons.rotate_cw,
   'rotate_ccw': LucideIcons.rotate_ccw,
   'refresh_cw': LucideIcons.refresh_cw,
@@ -112,7 +114,8 @@ const Map<String, IconData> lucideIconRegistry = <String, IconData>{
   'copy': LucideIcons.copy,
   'save': LucideIcons.save,
   'trash': LucideIcons.trash,
-  'trash_2': LucideIcons.trash_2,
+  // Compatibility alias for Lucide's former `trash_2` export.
+  'trash_2': LucideIcons.trash,
   'upload': LucideIcons.upload,
   'download': LucideIcons.download,
   'paperclip': LucideIcons.paperclip,
@@ -275,8 +278,11 @@ const Map<String, IconData> lucideIconRegistry = <String, IconData>{
   'gift': LucideIcons.gift,
   'award': LucideIcons.award,
   'trophy': LucideIcons.trophy,
-  'smile': LucideIcons.smile,
-  'frown': LucideIcons.frown,
+  'face_slightly_smiling': LucideIcons.face_slightly_smiling,
+  'face_slightly_frowning': LucideIcons.face_slightly_frowning,
+  // Compatibility aliases for Lucide's former emotion exports.
+  'smile': LucideIcons.face_slightly_smiling,
+  'frown': LucideIcons.face_slightly_frowning,
   'coffee': LucideIcons.coffee,
   'funnel': LucideIcons.funnel,
 };

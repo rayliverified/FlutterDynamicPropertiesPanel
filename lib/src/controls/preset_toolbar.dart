@@ -75,7 +75,7 @@ class PresetToolbar extends StatelessWidget {
 
           // Delete — gray by default, always red on hover
           SoftSaaSIconButton(
-            icon: LucideIcons.trash_2,
+            icon: LucideIcons.trash,
             tooltip: _canDelete
                 ? 'Delete current preset'
                 : 'Cannot delete default preset',
