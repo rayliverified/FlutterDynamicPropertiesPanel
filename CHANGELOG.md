@@ -1,3 +1,9 @@
+## 1.1.1
+
+- Updated `flutter_lucide` minimum to 1.48.0 and migrated the example's removed `building_2` icon to `building_complex`.
+- Updated the example to `cupertino_icons` 2.0.0.
+- Raised minimum supported SDKs to Dart 3.12 and Flutter 3.44 for the updated dependencies (package and example).
+
 ## 1.1.0
 
 - Added properties-only panel usage: schemas can now initialize an internal controller from `defaultValue` entries without passing `values`.

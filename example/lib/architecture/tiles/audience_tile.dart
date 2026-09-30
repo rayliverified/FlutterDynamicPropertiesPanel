@@ -20,7 +20,7 @@ class AudienceTile extends StatelessWidget {
         'enterprise': (
           label: 'Enterprise',
           reach: 312,
-          icon: LucideIcons.building_2,
+          icon: LucideIcons.building_complex,
         ),
       };
 
