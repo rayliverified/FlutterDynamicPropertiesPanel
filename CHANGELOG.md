@@ -1,3 +1,10 @@
+## 1.2.0
+
+- Fixed a rich-text toolbar range error when a selection starts at the first character.
+- Updated `flutter_lucide` to ^1.94.0. Migrated the size picker and rich-text toolbar and preserved the six legacy icon names in saved panel configurations.
+- Updated `textf` to ^3.0.0 (CommonMark inline parsing), `color_picker_plus` and `json_view_plus` to ^1.0.1, and `shared_preferences` to ^2.5.6.
+- The package and example now require Dart 3.13 and Flutter 3.47 or later for `textf` 3.
+
 ## 1.1.1
 
 - Updated `flutter_lucide` minimum to 1.48.0 and migrated the example's removed `building_2` icon to `building_complex`.

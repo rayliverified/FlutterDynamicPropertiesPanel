@@ -4,15 +4,15 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ">=3.12.0 <4.0.0"
-  flutter: ">=3.44.0"
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
     sdk: flutter
   dynamic_properties_panel:
     path: ..
-  flutter_lucide: ^1.48.0
+  flutter_lucide: ^1.94.0
   cupertino_icons: ^2.0.0
 
 dev_dependencies:

@@ -643,7 +643,7 @@ class _ChainLockButtonState extends State<_ChainLockButton> {
                 ? 'Unlink width and height'
                 : 'Link width and height',
             child: Icon(
-              widget.locked ? LucideIcons.link : LucideIcons.unlink,
+              widget.locked ? LucideIcons.link : LucideIcons.link_broken,
               size: 14,
               color: color,
             ),

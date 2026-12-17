@@ -50,7 +50,7 @@ extension on _Marker {
   };
 
   IconData get icon => switch (this) {
-    _Marker.bold => LucideIcons.bold,
+    _Marker.bold => LucideIcons.letter_b,
     _Marker.italic => LucideIcons.italic,
     _Marker.underline => LucideIcons.underline,
     _Marker.strike => LucideIcons.strikethrough,
@@ -213,6 +213,7 @@ class _SoftSaaSRichTextToolbarState extends State<SoftSaaSRichTextToolbar> {
   }
 
   bool _isWrapped(String text, int start, int end, _Marker m) {
+    if (start == 0) return false;
     final marker = m.open;
     final lineStart = text.lastIndexOf('\n', start - 1) + 1;
     final lineEndIdx = text.indexOf('\n', end);

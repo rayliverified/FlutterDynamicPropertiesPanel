@@ -21,7 +21,7 @@ This standalone package uses the published [`color_picker_plus`](https://pub.dev
 
 ```yaml
 dependencies:
-  dynamic_properties_panel: ^1.0.0
+  dynamic_properties_panel: ^1.2.0
 ```
 
 ```dart
